@@ -7,7 +7,7 @@ from pydantic import BaseModel, Field
 
 from main import check_url
 from App.database import init_db, get_history
-from App.feature import extract_features
+from feature import extract_features
 
 
 app = FastAPI(title="Phishing Link Checker API")
